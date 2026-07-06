@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Test.Core/Test.Core.csproj" />
+  <Project Path="Test.Services/Test.Services.csproj" />
+  <Project Path="TestDemo.APITests/TestDemo.APITests.csproj" />
+</Solution>
